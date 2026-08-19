@@ -5,6 +5,8 @@
 [![Twitter](https://img.shields.io/badge/Twitter-@jayrodge15-blue)](https://twitter.com/jayrodge15)
 [![NVIDIA](https://img.shields.io/badge/NVIDIA-Developer%20Advocate-green)](https://developer.nvidia.com/blog/author/jrodge/)
 
+![Profile views](https://komarev.com/ghpvc/?username=jayrodge&color=blueviolet)
+
 ## 🚀 About Me
 
 I'm a **Senior Developer Advocate - Large Language Models** at NVIDIA, where I demonstrate how developers can leverage GPU acceleration in their LLM workflows using tools and frameworks widely adopted by the developer community.
